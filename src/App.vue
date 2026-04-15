@@ -20,6 +20,11 @@
       MainTabBar,
       Icon,
       SvgIcon
+    },
+    data(){
+      return {
+        test: ''
+      }
     }
   }
 </script>
