@@ -23,7 +23,8 @@
     },
     data(){
       return {
-        test: ''
+        test: '',
+        testAdd: '',
       }
     }
   }
